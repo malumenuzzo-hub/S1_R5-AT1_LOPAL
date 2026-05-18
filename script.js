@@ -1,5 +1,6 @@
-let mensagem = "Contagem regressiva de 10 a 1"
-alert (mensagem)
-for (let i = 10; i >= 1; i = i - 1) {
-    alert (i)
+let soma = 0;
+alert ("A soma dos números de 1 a 10 é")
+for (let i = 1; i <= 10; i = i + 1) {
+    soma = soma + i 
+    alert (soma)
 }
