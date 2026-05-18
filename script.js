@@ -1,10 +1,25 @@
-let numero = (prompt("Digite um número"));
-alert ("A tabuada desse número até o 10 é ")
-let resultado = "";
-for (let i = 1; i <= 10; i = i + 1) {
-    let calculo = numero * i
-    resultado += `${numero} * ${i} = ${calculo}\n`
-    
-} 
+let opcao
 
-alert (`A tabuada do ${numero} é \n${resultado}`)
+do {
+    opcao = prompt (
+        "--- MENU PRINCIPAL ---\n" +
+        "1 - Inserir produto\n" +
+        "2 - Listar produtos\n" +
+        "3 - Sair\n\n" +
+        "Escolha uma opção:"
+    );
+    switch (opcao) {
+        case "1":
+            alert("Você escolheu: Inserir produto");
+            break;
+        case "2":
+            alert("Você escolheu: Listar produtos");
+            break;
+        case "3":
+            alert("Sistema encerrado");
+            break;
+        default:
+            alert("Opção inválida! Tente novamente.");
+            break;
+    }
+} while (opcao !== "3");
