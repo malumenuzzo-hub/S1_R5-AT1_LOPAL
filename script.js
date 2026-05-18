@@ -1,6 +1,10 @@
-let soma = 0;
-alert ("A soma dos números de 1 a 10 é")
+let numero = (prompt("Digite um número"));
+alert ("A tabuada desse número até o 10 é ")
+let resultado = "";
 for (let i = 1; i <= 10; i = i + 1) {
-    soma = soma + i 
-    alert (soma)
-}
+    let calculo = numero * i
+    resultado += `${numero} * ${i} = ${calculo}\n`
+    
+} 
+
+alert (`A tabuada do ${numero} é \n${resultado}`)
